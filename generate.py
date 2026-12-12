@@ -26,6 +26,7 @@ def get_skillset_definitions():
         "Streams": "The difficulty of this map mainly comes from streams.",
         "Physicality": "This map has patterning that requires high jackspeed relative to it's difficulty level.",
         "Stamina": "This map requires sustained physicality, consistency, or reading over a long period of time.",
+        "Jumpstream": "The difficulty of this map mainly comes from jumpstreams.",
         "Gimmicky": "This map may vary in difficulty greatly between different players."
     }
 
