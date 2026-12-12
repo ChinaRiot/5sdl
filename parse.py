@@ -7,7 +7,7 @@ from pathlib import Path
 
 def parse_list(input_text):
     demons = []
-    lines = input_text.strip().split('\n')
+    lines = input_text.strip().split('\n')[:75]
 
     pattern = r'^(.+?)\s+/\s+(.+?):\s+([\d.]+)\s*\((.+?)\)\s*(.*)$'
     

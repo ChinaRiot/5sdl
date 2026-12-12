@@ -36,7 +36,7 @@ def get_demon_face(tier):
         return "resources/InsaneDemon.png"
     elif tier >= 25:
         return "resources/HardDemon.png"
-    elif tier >= 23:
+    elif tier >= 23.5:
         return "resources/MediumDemon.png"
     else:
         return "resources/EasyDemon.png"

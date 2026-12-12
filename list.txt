@@ -18,6 +18,7 @@ wddg / unravel: 27 (streams, chokepoints, technical) https://osu.ppy.sh/beatmaps
 epic man 2 / Charade (feat. Vincente Void & Hash Gordon): 27 (streams, technical, chokepoints) https://osu.ppy.sh/beatmapsets/2298540#mania/4910518
 Relae / stop calling: 27 (technical) https://osu.ppy.sh/beatmapsets/2484635#mania/5453072
 oid45 / can't be anything: 27 (technical, jack) https://osu.ppy.sh/beatmapsets/2570403#mania/5720209
+chy030_ft_pH5_6 / Stained Satin: 27 (streams, technical, chokepoints) https://osu.ppy.sh/beatmapsets/2402920#mania/5211436
 Hydria / Rush (Cut Ver.): 27 (gimmicky, physicality, jack) https://osu.ppy.sh/beatmapsets/2081242#mania/4786702
 Carpihat / Jashin no Konrei, Gi wa Ai to Shiru.: 26.5 (streams, chokepoints, jumpstream)  https://osu.ppy.sh/beatmapsets/2535368#mania/5606802
 devilcity / Sea of Stars: 26.5 (streams, chokepoints, technical) https://osu.ppy.sh/beatmapsets/2483083#mania/5448715
@@ -42,6 +43,7 @@ Jepetski / The Empress scream off ver: 24.5 (jumpstream, stamina, chokepoints) h
 Atman / Bosen: 24.5 (chokepoints, technical) https://osu.ppy.sh/beatmapsets/2387241#mania/5164718
 Valedict / Love Song "Negradolna": 24 (streams) https://osu.ppy.sh/beatmapsets/2127480#mania/4472434
 hna / B.O.L.: 24 (jumpstream, stamina, streams) https://osu.ppy.sh/beatmapsets/2055265#mania/4294594
+IceDynamix / MAKE A LOSER (Instrumental Ver.): 24 (streams, stamina, technical) https://osu.ppy.sh/beatmapsets/2620235#mania/5880813
 Hylotl / Surface Tension: 24 (jumpstream, stamina, streams) https://osu.ppy.sh/beatmapsets/2435344#mania/5308443
 -mint- / Cortex Charger: 24 (jumpstream, stamina) https://osu.ppy.sh/beatmapsets/2062236#mania/4345082
 gzdongsheng / Kegarenaki Bara Juuji: 24 (jumpstream, streams, stamina) https://osu.ppy.sh/beatmapsets/2320672#mania/4971502
@@ -57,6 +59,7 @@ Drimba / Love On The Brain: 23.5 (streams, chokepoints, technical) https://osu.p
 snomi / Scattered Pancakes (Short Ver.): 23.5 (technical, jack, streams) https://osu.ppy.sh/beatmapsets/2205899#mania/4670327
 Znow / The Fucking Apocalypse: 23.5 (streams, technical, stamina) https://osu.ppy.sh/beatmapsets/2467699#mania/5628779
 Reihynn / I'm For You: 23.5 (streams, stamina, technical) https://osu.ppy.sh/beatmapsets/2322259#mania/4975670
+Monoseul / Hold Angel: 23.5 (streams, chokepoints, jumpstream) https://osu.ppy.sh/beatmapsets/2445891#mania/5338803
 chy030_ft_pH5_6 / TERRAFORGE: 23.5 (technical, jumpstream) https://osu.ppy.sh/beatmapsets/2524412#mania/5575110
 Chandelure / Z:iRNiTRA: 23.5 (technical, chokepoints) https://osu.ppy.sh/beatmapsets/1882252#mania/3875186
 [GB]SuddenDeath / Sabaku de: 23.5 (streams, technical, jack) https://osu.ppy.sh/beatmapsets/2304774#mania/5056781
@@ -66,7 +69,7 @@ James May / Internet Exploder: 23 (technical, streams, jack) https://osu.ppy.sh/
 yocex / Sacamostro Prod. By DJ Kelvin El Sacamostro: 23 (streams, stamina, jack) https://osu.ppy.sh/beatmapsets/2221034#mania/4709920
 -mint- / Purple Palace: 23 (streams, chokepoints, jack) https://osu.ppy.sh/beatmapsets/1569527#mania/3205077
 -mint- / Revenge (feat. CaptainSparklez) (ReeK's "Dude, What's A Genre?" Remix): 23 (streams, jack, technical) https://osu.ppy.sh/beatmapsets/1205236#mania/2509739
-Monoseul / Hold Angel: 22.5 (streams) https://osu.ppy.sh/beatmapsets/2445891#mania/5338803
+Scisso / Meteoric Impact: 22.5 (jumpstream, stamina, chokepoints) https://osu.ppy.sh/beatmapsets/2606768#mania/5833575
 [GB]Cinelia / TERABYTE: 22.5 (streams) https://osu.ppy.sh/beatmapsets/2412599#mania/5241176
 uL- / O: 22.5 (technical, chokepoints) https://osu.ppy.sh/beatmapsets/2027374#mania/4225917
 0DZ0 / PEACE BREAKER (Cut Ver.): 22.5 (streams, technical, chokepoints) https://osu.ppy.sh/beatmapsets/1842152#mania/4712641
