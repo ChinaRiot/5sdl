@@ -49,6 +49,7 @@ Hylotl / Surface Tension: 24 (jumpstream, stamina, streams) https://osu.ppy.sh/b
 -mint- / Cortex Charger: 24 (jumpstream, stamina) https://osu.ppy.sh/beatmapsets/2062236#mania/4345082
 gzdongsheng / Kegarenaki Bara Juuji: 24 (jumpstream, streams, stamina) https://osu.ppy.sh/beatmapsets/2320672#mania/4971502
 datoujia / Swirls of the Stream: 24 (streams, stamina, technical) https://osu.ppy.sh/beatmapsets/1878322#mania/3866394
+_Yunazu / Izumi 7983: 24 (technical, physicality, streams) https://osu.ppy.sh/beatmapsets/2593103#mania/5789785
 Antipole / Gaviscon (Cut Ver.): 24 (technical) https://osu.ppy.sh/beatmapsets/2298494#mania/4910398
 Feylos / Dark Sheep: 24 (streams, chokepoints, technical) https://osu.ppy.sh/beatmapsets/939798#mania/2624413
 BadDragon / d e a t h p i a n o ~for four pianos~: 24 (jack, chokepoints, technical) https://osu.ppy.sh/beatmapsets/2378029#mania/5200173
