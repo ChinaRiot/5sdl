@@ -4,8 +4,20 @@
   "demons": [
     {
       "rank": 1,
+      "name": "Bury the Light",
+      "creator": "﻿mohca",
+      "tier": 32.0,
+      "skillsets": [
+        "Streams",
+        "Chokepoints",
+        "Stamina"
+      ],
+      "description": "https://osu.ppy.sh/beatmapsets/2551439#mania/5660241"
+    },
+    {
+      "rank": 2,
       "name": "!!! IMPULSIVE <!!> WAVE !!!",
-      "creator": "﻿Valedict",
+      "creator": "Valedict",
       "tier": 30.5,
       "skillsets": [
         "Streams",
@@ -14,7 +26,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2438724#mania/5318853"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "name": "Ocean's Legacy",
       "creator": "AelSan",
       "tier": 30.0,
@@ -26,7 +38,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2541937#mania/5630480"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "stresstest",
       "creator": "Callionet",
       "tier": 30.0,
@@ -38,7 +50,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2613635#mania/5874358"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "Akuma no Uta",
       "creator": "Atman",
       "tier": 30.0,
@@ -50,7 +62,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2432714#mania/5300575"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "Hikari yo",
       "creator": "elexire",
       "tier": 29.5,
@@ -62,7 +74,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2623905#mania/5893700"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Chimera",
       "creator": "[GB]SuddenDeath",
       "tier": 29.5,
@@ -74,7 +86,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1959243#mania/4059782"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Mare Nectaris (Camellia's \"Ingenii\" Remix)",
       "creator": "0DZ0",
       "tier": 29.5,
@@ -85,7 +97,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2253779#mania/4793983"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Allow",
       "creator": "Sakuragi Kaware",
       "tier": 29.0,
@@ -97,7 +109,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2375406#mania/5131269"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Hirefuse Gumin-domo! - Hime-sama Go-ranshin All Night Hourai Live -",
       "creator": "0DZ0",
       "tier": 29.0,
@@ -109,7 +121,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2347713#mania/5401607"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Unmeiron",
       "creator": "Monheim",
       "tier": 28.5,
@@ -121,7 +133,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2021922#mania/4210848"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Yuuaku no Inori - Anima immortalis est. -",
       "creator": "RTrigger",
       "tier": 28.0,
@@ -132,7 +144,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2479501#mania/5439069"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "?_?",
       "creator": "Naiibe",
       "tier": 28.0,
@@ -143,7 +155,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2174796#mania/4591692"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "To the Hellfire",
       "creator": "Domajnyk Pear",
       "tier": 28.0,
@@ -154,7 +166,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1991993#mania/4255232"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "NANOHANA",
       "creator": "Ska",
       "tier": 28.0,
@@ -165,7 +177,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1392782#mania/2875490"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Requiem",
       "creator": "Domajnyk Pear",
       "tier": 27.5,
@@ -176,7 +188,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2168878#mania/4653183"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "Onus Regulus",
       "creator": "uL-",
       "tier": 27.0,
@@ -188,7 +200,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2046363#mania/4283840"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "unravel",
       "creator": "wddg",
       "tier": 27.0,
@@ -200,7 +212,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2388601#mania/5168985"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Charade (feat. Vincente Void & Hash Gordon)",
       "creator": "epic man 2",
       "tier": 27.0,
@@ -212,7 +224,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2298540#mania/4910518"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "stop calling",
       "creator": "Relae",
       "tier": 27.0,
@@ -222,7 +234,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2484635#mania/5453072"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "can't be anything",
       "creator": "oid45",
       "tier": 27.0,
@@ -233,7 +245,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2570403#mania/5720209"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Stained Satin",
       "creator": "chy030_ft_pH5_6",
       "tier": 27.0,
@@ -245,7 +257,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2402920#mania/5211436"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Rush (Cut Ver.)",
       "creator": "Hydria",
       "tier": 27.0,
@@ -257,7 +269,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2081242#mania/4786702"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Jashin no Konrei, Gi wa Ai to Shiru.",
       "creator": "Carpihat",
       "tier": 26.5,
@@ -269,7 +281,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2535368#mania/5606802"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Sea of Stars",
       "creator": "devilcity",
       "tier": 26.5,
@@ -281,7 +293,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2483083#mania/5448715"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Circuit Surfer",
       "creator": "Archaic84",
       "tier": 26.0,
@@ -293,7 +305,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2464514#mania/5480227"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "The Azure Arbitrator",
       "creator": "lemonguy",
       "tier": 26.0,
@@ -305,7 +317,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1598591#mania/3264851"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Shinbatsu o Tadori Kyoukotsu ni Itaru",
       "creator": "Evening",
       "tier": 26.0,
@@ -317,7 +329,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1647221#mania/3362200"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "Apistat Commander",
       "creator": "Ninaye",
       "tier": 26.0,
@@ -329,7 +341,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2302552#mania/4921389"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "kill the dog",
       "creator": "Paraxia",
       "tier": 25.5,
@@ -341,7 +353,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2126332#mania/4469719"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "team edward",
       "creator": "White Hare",
       "tier": 25.5,
@@ -352,7 +364,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1858055#mania/4592614"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "Tu Falta De Querer",
       "creator": "Gera",
       "tier": 25.5,
@@ -364,7 +376,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2481465#mania/5444493"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "Shinsha / HgS",
       "creator": "-mint-",
       "tier": 25.0,
@@ -376,7 +388,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2062237#mania/4311929"
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "quietly, quietly die",
       "creator": "Monheim",
       "tier": 25.0,
@@ -387,7 +399,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2369290#mania/5119577"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "Bookmaker",
       "creator": "Hydria",
       "tier": 25.0,
@@ -398,7 +410,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1305249#mania/3460359"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "Calm Down Juliet (What A Drama Queen)",
       "creator": "epic man 2",
       "tier": 25.0,
@@ -409,7 +421,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1819015#mania/3732144"
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "volcanic (Short Ver.)",
       "creator": "-Enma-",
       "tier": 25.0,
@@ -420,7 +432,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2484096#mania/5452618"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "Otherside Dance Fall!!!",
       "creator": "_shu",
       "tier": 25.0,
@@ -431,7 +443,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2566798#mania/5756352"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "COLORS",
       "creator": "wddg",
       "tier": 24.5,
@@ -443,7 +455,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2412216#mania/5238395"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "Hitsuunaru Kyouon wa Kanashiki Kaikou mode:Omega",
       "creator": "Alptraum",
       "tier": 24.5,
@@ -454,7 +466,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1936926#mania/4244726"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "Gunkyouzouteki Soseiriron",
       "creator": "elexire",
       "tier": 24.5,
@@ -464,7 +476,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2379162#mania/5141188"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "Cry",
       "creator": "Hydria",
       "tier": 24.5,
@@ -476,7 +488,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1313433#mania/3805865"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Risoku",
       "creator": "caracol",
       "tier": 24.5,
@@ -488,7 +500,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2616511#mania/5867959"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "The Empress scream off ver",
       "creator": "Jepetski",
       "tier": 24.5,
@@ -500,7 +512,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/315435#mania/713128"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "Bosen",
       "creator": "Atman",
       "tier": 24.5,
@@ -511,7 +523,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2387241#mania/5164718"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "Love Song \"Negradolna\"",
       "creator": "Valedict",
       "tier": 24.0,
@@ -521,7 +533,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2127480#mania/4472434"
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "B.O.L.",
       "creator": "hna",
       "tier": 24.0,
@@ -533,7 +545,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2055265#mania/4294594"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "MAKE A LOSER (Instrumental Ver.)",
       "creator": "IceDynamix",
       "tier": 24.0,
@@ -545,7 +557,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2620235#mania/5880813"
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "Surface Tension",
       "creator": "Hylotl",
       "tier": 24.0,
@@ -557,7 +569,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2435344#mania/5308443"
     },
     {
-      "rank": 49,
+      "rank": 50,
       "name": "Cortex Charger",
       "creator": "-mint-",
       "tier": 24.0,
@@ -568,7 +580,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2062236#mania/4345082"
     },
     {
-      "rank": 50,
+      "rank": 51,
       "name": "Kegarenaki Bara Juuji",
       "creator": "gzdongsheng",
       "tier": 24.0,
@@ -580,7 +592,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2320672#mania/4971502"
     },
     {
-      "rank": 51,
+      "rank": 52,
       "name": "Swirls of the Stream",
       "creator": "datoujia",
       "tier": 24.0,
@@ -592,7 +604,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1878322#mania/3866394"
     },
     {
-      "rank": 52,
+      "rank": 53,
       "name": "Izumi 7983",
       "creator": "_Yunazu",
       "tier": 24.0,
@@ -604,7 +616,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2593103#mania/5789785"
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "Gaviscon (Cut Ver.)",
       "creator": "Antipole",
       "tier": 24.0,
@@ -614,7 +626,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2298494#mania/4910398"
     },
     {
-      "rank": 54,
+      "rank": 55,
       "name": "Dark Sheep",
       "creator": "Feylos",
       "tier": 24.0,
@@ -626,7 +638,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/939798#mania/2624413"
     },
     {
-      "rank": 55,
+      "rank": 56,
       "name": "d e a t h p i a n o ~for four pianos~",
       "creator": "BadDragon",
       "tier": 24.0,
@@ -638,7 +650,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2378029#mania/5200173"
     },
     {
-      "rank": 56,
+      "rank": 57,
       "name": "Blastix Riotz (\"Fullblast\" Long ver.)",
       "creator": "Penguinosity",
       "tier": 24.0,
@@ -649,7 +661,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1620414#mania/3308535"
     },
     {
-      "rank": 57,
+      "rank": 58,
       "name": "Oxalis",
       "creator": "Monoseul",
       "tier": 23.5,
@@ -661,7 +673,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2386206#mania/5161539"
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "Mushi no Sumu Tokoro -Ugomeki wa nao fukamaru-",
       "creator": "0DZ0",
       "tier": 23.5,
@@ -672,7 +684,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2290609#mania/5055195"
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "Vibrant",
       "creator": "Dreamwalker",
       "tier": 23.5,
@@ -684,7 +696,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2181186#mania/4607926"
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "Love On The Brain",
       "creator": "Drimba",
       "tier": 23.5,
@@ -696,7 +708,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2563364#mania/5699426"
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "Scattered Pancakes (Short Ver.)",
       "creator": "snomi",
       "tier": 23.5,
@@ -708,7 +720,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2205899#mania/4670327"
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "The Fucking Apocalypse",
       "creator": "Znow",
       "tier": 23.5,
@@ -720,7 +732,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2467699#mania/5628779"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "I'm For You",
       "creator": "Reihynn",
       "tier": 23.5,
@@ -732,7 +744,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2322259#mania/4975670"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "Hold Angel",
       "creator": "Monoseul",
       "tier": 23.5,
@@ -744,7 +756,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2445891#mania/5338803"
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "TERRAFORGE",
       "creator": "chy030_ft_pH5_6",
       "tier": 23.5,
@@ -755,7 +767,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2524412#mania/5575110"
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "Z:iRNiTRA",
       "creator": "Chandelure",
       "tier": 23.5,
@@ -766,7 +778,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1882252#mania/3875186"
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "Sabaku de",
       "creator": "[GB]SuddenDeath",
       "tier": 23.5,
@@ -778,7 +790,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2304774#mania/5056781"
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "GEMS D'ARMES",
       "creator": "RandomeLoL",
       "tier": 23.0,
@@ -789,7 +801,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2013874#mania/4190867"
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "Sugar/Tzu",
       "creator": "Pope Gadget",
       "tier": 23.0,
@@ -799,7 +811,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2435325#mania/5308401"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "Internet Exploder",
       "creator": "James May",
       "tier": 23.0,
@@ -811,7 +823,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2612657#mania/5852770"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "Sacamostro Prod. By DJ Kelvin El Sacamostro",
       "creator": "yocex",
       "tier": 23.0,
@@ -823,7 +835,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/2221034#mania/4709920"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "Purple Palace",
       "creator": "-mint-",
       "tier": 23.0,
@@ -835,7 +847,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1569527#mania/3205077"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "Revenge (feat. CaptainSparklez) (ReeK's \"Dude, What's A Genre?\" Remix)",
       "creator": "-mint-",
       "tier": 23.0,
@@ -847,7 +859,7 @@
       "description": "https://osu.ppy.sh/beatmapsets/1205236#mania/2509739"
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "Meteoric Impact",
       "creator": "Scisso",
       "tier": 22.5,
@@ -857,16 +869,6 @@
         "Chokepoints"
       ],
       "description": "https://osu.ppy.sh/beatmapsets/2606768#mania/5833575"
-    },
-    {
-      "rank": 75,
-      "name": "TERABYTE",
-      "creator": "[GB]Cinelia",
-      "tier": 22.5,
-      "skillsets": [
-        "Streams"
-      ],
-      "description": "https://osu.ppy.sh/beatmapsets/2412599#mania/5241176"
     }
   ]
 }
